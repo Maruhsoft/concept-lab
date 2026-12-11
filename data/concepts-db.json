@@ -167,7 +167,7 @@
         {
           "id": "go-goroutines-channels",
           "title": "Goroutines & Channels",
-          "description": "Lightweight concurrent functions (goroutines) communicating via typed channels. The foundation of Go's concurrency model ("do not communicate by sharing memory; share memory by communicating").",
+          "description": "Lightweight concurrent functions (goroutines) communicating via typed channels. The foundation of Go's concurrency model (\"do not communicate by sharing memory; share memory by communicating\").",
           "difficulty": "intermediate",
           "tags": ["concurrency", "csp"],
           "status": "pending",
@@ -181,8 +181,8 @@
           "description": "Go interfaces are satisfied implicitly. This enables powerful composition and decoupling without explicit implements declarations.",
           "difficulty": "beginner",
           "tags": ["oop", "composition", "decoupling"],
-          "status": "pending",
-          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "status": "implemented",
+          "implementation": { "branch": "go-interfaces", "path": "implementations/go/go-interfaces", "pr_number": null, "issue_number": null },
           "related": [],
           "resources": []
         },
