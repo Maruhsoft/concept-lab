@@ -30,7 +30,7 @@ Each technology entry contains concepts with:
 - Clear title & description
 - Difficulty level
 - Status (`pending` | `in_progress` | `implemented` | `needs_review`)
-- Links to branches, PRs, and issues when work exists
+- Links to branches and issues when work exists
 - Tags and related concepts
 
 Cross-cutting concepts (SOLID, design patterns, concurrency models, etc.) are also tracked.
@@ -39,12 +39,12 @@ Cross-cutting concepts (SOLID, design patterns, concurrency models, etc.) are al
 
 Contributors (starting with maruhsoft and the wider community):
 
-1. Choose a pending concept with real educational value
-2. Create a focused branch (for example `python-decorators`)
-3. Write a clear, idiomatic example plus a teaching README
+1. Choose a pending concept with real educational value (any technology remains eligible)
+2. Create a focused branch named after the concept (for example `python-decorators`)
+3. Write a clear, idiomatic example plus a teaching README on that branch
 4. Update the concept status and links in the database
-5. Open a pull request that helps reviewers and learners understand the idea
-6. Use issues to track remaining depth or ideas that need more thought
+5. Leave the branch as a self-contained explanation of the concept; it need not be merged to main
+6. Open issues for any remaining depth, missing examples, or ideas that need more thought so later work can complete and close them
 
 Clarity, correctness, and teaching quality matter more than speed or volume.
 
