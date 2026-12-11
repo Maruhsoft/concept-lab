@@ -1,0 +1,347 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "description": "Living database mapping languages, frameworks and technologies to educational concepts for the open-source community.",
+    "last_updated": "2026-12-11",
+    "maintainer": "Maruhsoft"
+  },
+  "technologies": {
+    "python": {
+      "name": "Python",
+      "category": "language",
+      "website": "https://www.python.org",
+      "concepts": [
+        {
+          "id": "python-decorators",
+          "title": "Decorators",
+          "description": "A decorator is a function that takes another function and extends its behavior without permanently modifying it. Used heavily for logging, timing, authentication, caching, and framework features (Flask, FastAPI, pytest).",
+          "difficulty": "intermediate",
+          "tags": ["functional", "metaprogramming", "closures"],
+          "status": "pending",
+          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "related": ["python-closures", "python-higher-order-functions"],
+          "resources": []
+        },
+        {
+          "id": "python-generators",
+          "title": "Generators & Yield",
+          "description": "Generators allow lazy iteration and memory-efficient processing of large (or infinite) sequences using the yield keyword and the iterator protocol.",
+          "difficulty": "intermediate",
+          "tags": ["iteration", "lazy-evaluation", "memory"],
+          "status": "pending",
+          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "related": ["python-iterators"],
+          "resources": []
+        },
+        {
+          "id": "python-context-managers",
+          "title": "Context Managers",
+          "description": "The with statement and context managers provide a clean way to acquire and release resources (files, locks, connections) with guaranteed cleanup via __enter__/__exit__ or contextlib.",
+          "difficulty": "beginner",
+          "tags": ["resource-management", "clean-code"],
+          "status": "pending",
+          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "related": [],
+          "resources": []
+        },
+        {
+          "id": "python-async-await",
+          "title": "Async / Await & Event Loop",
+          "description": "Cooperative multitasking using coroutines, the asyncio event loop, and async/await syntax for concurrent I/O-bound work without threads.",
+          "difficulty": "advanced",
+          "tags": ["concurrency", "asyncio", "io"],
+          "status": "pending",
+          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "related": ["concurrency-models"],
+          "resources": []
+        },
+        {
+          "id": "python-type-hints",
+          "title": "Type Hints & Static Typing",
+          "description": "Optional static type annotations that improve readability, enable better tooling (mypy, pyright), and document expected interfaces without runtime cost.",
+          "difficulty": "beginner",
+          "tags": ["typing", "tooling", "documentation"],
+          "status": "pending",
+          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "related": [],
+          "resources": []
+        }
+      ]
+    },
+    "javascript": {
+      "name": "JavaScript",
+      "category": "language",
+      "website": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+      "concepts": [
+        {
+          "id": "js-closures",
+          "title": "Closures",
+          "description": "A closure is the combination of a function and the lexical environment within which that function was declared. Enables data privacy, partial application, and many design patterns.",
+          "difficulty": "intermediate",
+          "tags": ["scope", "lexical", "functional"],
+          "status": "pending",
+          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "related": ["js-scope-chain"],
+          "resources": []
+        },
+        {
+          "id": "js-promises-async",
+          "title": "Promises & Async/Await",
+          "description": "Promises represent eventual completion (or failure) of asynchronous operations. async/await provides syntactic sugar over promises for sequential-looking asynchronous code.",
+          "difficulty": "intermediate",
+          "tags": ["async", "concurrency", "error-handling"],
+          "status": "pending",
+          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "related": [],
+          "resources": []
+        },
+        {
+          "id": "js-prototypes",
+          "title": "Prototypal Inheritance",
+          "description": "JavaScript's core inheritance model based on prototype chains rather than classical class hierarchies. Understanding prototypes is essential for mastering the language.",
+          "difficulty": "advanced",
+          "tags": ["oop", "inheritance", "language-fundamentals"],
+          "status": "pending",
+          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "related": [],
+          "resources": []
+        },
+        {
+          "id": "js-event-loop",
+          "title": "Event Loop & Microtasks",
+          "description": "The concurrency model of JavaScript: call stack, task queue, microtask queue, and how the event loop coordinates asynchronous callbacks and promises.",
+          "difficulty": "advanced",
+          "tags": ["concurrency", "runtime", "browser", "nodejs"],
+          "status": "pending",
+          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "related": ["concurrency-models"],
+          "resources": []
+        }
+      ]
+    },
+    "typescript": {
+      "name": "TypeScript",
+      "category": "language",
+      "website": "https://www.typescriptlang.org",
+      "concepts": [
+        {
+          "id": "ts-generics",
+          "title": "Generics",
+          "description": "Generics enable writing reusable, type-safe components that work over a variety of types while preserving type information.",
+          "difficulty": "intermediate",
+          "tags": ["typing", "generics", "reusability"],
+          "status": "pending",
+          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "related": [],
+          "resources": []
+        },
+        {
+          "id": "ts-utility-types",
+          "title": "Utility Types",
+          "description": "Built-in mapped and conditional types (Partial, Required, Pick, Omit, Record, etc.) that transform existing types for common patterns.",
+          "difficulty": "intermediate",
+          "tags": ["typing", "mapped-types"],
+          "status": "pending",
+          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "related": ["ts-generics"],
+          "resources": []
+        },
+        {
+          "id": "ts-discriminated-unions",
+          "title": "Discriminated Unions",
+          "description": "A pattern combining union types with a common literal property (the discriminant) that enables exhaustive type narrowing and safer state machines.",
+          "difficulty": "intermediate",
+          "tags": ["typing", "pattern", "state"],
+          "status": "pending",
+          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "related": [],
+          "resources": []
+        }
+      ]
+    },
+    "go": {
+      "name": "Go",
+      "category": "language",
+      "website": "https://go.dev",
+      "concepts": [
+        {
+          "id": "go-goroutines-channels",
+          "title": "Goroutines & Channels",
+          "description": "Lightweight concurrent functions (goroutines) communicating via typed channels. The foundation of Go's concurrency model ("do not communicate by sharing memory; share memory by communicating").",
+          "difficulty": "intermediate",
+          "tags": ["concurrency", "csp"],
+          "status": "pending",
+          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "related": ["concurrency-models"],
+          "resources": []
+        },
+        {
+          "id": "go-interfaces",
+          "title": "Interfaces (Implicit)",
+          "description": "Go interfaces are satisfied implicitly. This enables powerful composition and decoupling without explicit implements declarations.",
+          "difficulty": "beginner",
+          "tags": ["oop", "composition", "decoupling"],
+          "status": "pending",
+          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "related": [],
+          "resources": []
+        },
+        {
+          "id": "go-error-handling",
+          "title": "Explicit Error Handling",
+          "description": "Go treats errors as values. The idiomatic if err != nil pattern, error wrapping, and sentinel vs custom errors.",
+          "difficulty": "beginner",
+          "tags": ["error-handling", "idioms"],
+          "status": "pending",
+          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "related": [],
+          "resources": []
+        }
+      ]
+    },
+    "rust": {
+      "name": "Rust",
+      "category": "language",
+      "website": "https://www.rust-lang.org",
+      "concepts": [
+        {
+          "id": "rust-ownership",
+          "title": "Ownership, Borrowing & Lifetimes",
+          "description": "Rust's unique memory safety system: each value has a single owner, borrowing rules prevent data races, and lifetimes ensure references remain valid.",
+          "difficulty": "advanced",
+          "tags": ["memory-safety", "systems", "borrowing"],
+          "status": "pending",
+          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "related": [],
+          "resources": []
+        },
+        {
+          "id": "rust-traits",
+          "title": "Traits",
+          "description": "Traits define shared behavior. They are similar to interfaces but more powerful with associated types, default methods, and trait bounds.",
+          "difficulty": "intermediate",
+          "tags": ["abstraction", "generics", "polymorphism"],
+          "status": "pending",
+          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "related": [],
+          "resources": []
+        },
+        {
+          "id": "rust-error-handling",
+          "title": "Result & Option",
+          "description": "Rust encodes success/failure and presence/absence in the type system with Result<T, E> and Option<T>, forcing explicit handling via match, ?, or combinators.",
+          "difficulty": "beginner",
+          "tags": ["error-handling", "type-system"],
+          "status": "pending",
+          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "related": [],
+          "resources": []
+        }
+      ]
+    },
+    "react": {
+      "name": "React",
+      "category": "framework",
+      "website": "https://react.dev",
+      "concepts": [
+        {
+          "id": "react-hooks",
+          "title": "Hooks (useState, useEffect, custom)",
+          "description": "Hooks let you use state and other React features in function components. Understanding rules of hooks, dependency arrays, and custom hooks is essential.",
+          "difficulty": "intermediate",
+          "tags": ["state", "side-effects", "composition"],
+          "status": "pending",
+          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "related": [],
+          "resources": []
+        },
+        {
+          "id": "react-composition",
+          "title": "Component Composition",
+          "description": "Building UIs by composing smaller components. Children, render props, and compound components patterns.",
+          "difficulty": "intermediate",
+          "tags": ["composition", "patterns", "ui"],
+          "status": "pending",
+          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "related": [],
+          "resources": []
+        }
+      ]
+    },
+    "nodejs": {
+      "name": "Node.js",
+      "category": "runtime",
+      "website": "https://nodejs.org",
+      "concepts": [
+        {
+          "id": "node-streams",
+          "title": "Streams",
+          "description": "Streams provide an efficient way to handle reading/writing data piece by piece. Readable, Writable, Transform, and Duplex streams power much of Node's I/O.",
+          "difficulty": "intermediate",
+          "tags": ["io", "performance", "backpressure"],
+          "status": "pending",
+          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "related": [],
+          "resources": []
+        },
+        {
+          "id": "node-event-emitter",
+          "title": "EventEmitter",
+          "description": "The observer pattern implemented as a core Node class. Many Node APIs are EventEmitters. Understanding on/emit and error handling is foundational.",
+          "difficulty": "beginner",
+          "tags": ["events", "observer", "patterns"],
+          "status": "pending",
+          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "related": [],
+          "resources": []
+        }
+      ]
+    }
+  },
+  "cross_cutting": [
+    {
+      "id": "solid-principles",
+      "title": "SOLID Principles",
+      "description": "Five design principles (Single Responsibility, Open-Closed, Liskov Substitution, Interface Segregation, Dependency Inversion) that make software designs more understandable, flexible, and maintainable.",
+      "difficulty": "intermediate",
+      "tags": ["design", "oop", "architecture"],
+      "status": "pending",
+      "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+      "related": ["design-patterns"],
+      "resources": []
+    },
+    {
+      "id": "design-patterns",
+      "title": "Classic Design Patterns",
+      "description": "Reusable solutions to common problems (Factory, Strategy, Observer, Decorator, Adapter, etc.). Implementations should show both structure and when to apply them.",
+      "difficulty": "intermediate",
+      "tags": ["patterns", "architecture"],
+      "status": "pending",
+      "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+      "related": ["solid-principles"],
+      "resources": []
+    },
+    {
+      "id": "concurrency-models",
+      "title": "Concurrency Models Comparison",
+      "description": "Threads & locks vs actors vs CSP (channels) vs async/await vs STM. Understanding trade-offs helps choose the right model for a problem.",
+      "difficulty": "advanced",
+      "tags": ["concurrency", "architecture", "systems"],
+      "status": "pending",
+      "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+      "related": ["go-goroutines-channels", "python-async-await", "js-event-loop"],
+      "resources": []
+    },
+    {
+      "id": "testing-strategies",
+      "title": "Testing Strategies (Unit, Integration, E2E)",
+      "description": "The testing pyramid, when to mock, property-based testing, contract testing, and how to keep tests maintainable and fast.",
+      "difficulty": "intermediate",
+      "tags": ["testing", "quality"],
+      "status": "pending",
+      "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+      "related": [],
+      "resources": []
+    }
+  ]
+}

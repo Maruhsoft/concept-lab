@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Maruhsoft/concept-lab/schemas/concepts-db.schema.json",
+  "title": "Concept Lab Database",
+  "type": "object",
+  "required": ["meta", "technologies", "cross_cutting"],
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": ["version", "description", "last_updated", "maintainer"],
+      "properties": {
+        "version": { "type": "string" },
+        "description": { "type": "string" },
+        "last_updated": { "type": "string", "format": "date" },
+        "maintainer": { "type": "string" }
+      }
+    },
+    "technologies": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["name", "category", "concepts"],
+        "properties": {
+          "name": { "type": "string" },
+          "category": { "type": "string", "enum": ["language", "framework", "library", "tool", "runtime", "paradigm"] },
+          "website": { "type": "string", "format": "uri" },
+          "concepts": {
+            "type": "array",
+            "items": { "$ref": "#/$defs/concept" }
+          }
+        }
+      }
+    },
+    "cross_cutting": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/concept" }
+    }
+  },
+  "$defs": {
+    "concept": {
+      "type": "object",
+      "required": ["id", "title", "description", "difficulty", "status"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "difficulty": { "type": "string", "enum": ["beginner", "intermediate", "advanced"] },
+        "tags": { "type": "array", "items": { "type": "string" } },
+        "status": { "type": "string", "enum": ["pending", "in_progress", "implemented", "needs_review", "needs_human"] },
+        "implementation": {
+          "type": "object",
+          "properties": {
+            "branch": { "type": ["string", "null"] },
+            "path": { "type": ["string", "null"] },
+            "pr_number": { "type": ["integer", "null"] },
+            "issue_number": { "type": ["integer", "null"] }
+          }
+        },
+        "related": { "type": "array", "items": { "type": "string" } },
+        "resources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "title": { "type": "string" },
+              "url": { "type": "string" }
+            }
+          }
+        }
+      }
+    }
+  }
+}
