@@ -2,15 +2,9 @@
 
 **Educating the open-source community through living, implemented concepts.**
 
-This repository maintains a structured JSON database that maps programming languages, frameworks, libraries, and tools to core computer science and software engineering concepts. A daily process we call **the Weaver** continuously:
+This repository maintains a structured JSON database that maps programming languages, frameworks, libraries, and tools to core computer science and software engineering concepts. The aim is a living textbook of practical implementations that anyone can learn from, contribute to, and reuse.
 
-1. Selects high-value pending concepts
-2. Implements clean, educational examples on well-named feature branches
-3. Opens pull requests with clear explanations
-4. Creates issues for remaining or complex work
-5. Progressively closes issues and expands the knowledge base
-
-The goal is a living textbook of practical implementations that anyone can learn from, contribute to, and reuse.
+Human ingenuity drives every example: careful selection of concepts, clear teaching material, idiomatic code, and thoughtful documentation.
 
 ## Repository Structure
 
@@ -21,8 +15,6 @@ The goal is a living textbook of practical implementations that anyone can learn
 ├── schemas/
 │   └── concepts-db.schema.json   # JSON Schema for validation
 ├── implementations/              # Educational examples (by technology)
-├── docs/
-│   └── WEAVER.md                 # Guidelines for the Weaver process
 ├── .github/
 │   └── ISSUE_TEMPLATE/
 └── README.md
@@ -38,25 +30,23 @@ Each technology entry contains concepts with:
 - Clear title & description
 - Difficulty level
 - Status (`pending` | `in_progress` | `implemented` | `needs_review`)
-- Links to branches, PRs, and issues
+- Links to branches, PRs, and issues when work exists
 - Tags and related concepts
 
 Cross-cutting concepts (SOLID, design patterns, concurrency models, etc.) are also tracked.
 
-## How the Weaver Works
+## How Work Happens
 
-A scheduled process runs several times daily. On each run the Weaver:
+Contributors (starting with maruhsoft and the wider community):
 
-1. Reads the current `concepts-db.json`
-2. Prioritizes pending concepts (educational value, difficulty balance, coverage)
-3. Creates a branch named `weave/<tech>-<concept-slug>`
-4. Implements a focused, well-documented example (code + teaching README)
-5. Updates the database status and links
-6. Opens a PR (or continues existing work)
-7. Creates GitHub issues for concepts that need more human insight or larger scope
-8. Attempts to close previously opened issues by completing remaining work
+1. Choose a pending concept with real educational value
+2. Create a focused branch (e.g. `python-decorators` or `weave/python-decorators`)
+3. Write a clear, idiomatic example plus a teaching README
+4. Update the concept status and links in the database
+5. Open a pull request that helps reviewers and learners understand the idea
+6. Use issues to track remaining depth or ideas that need more thought
 
-Community members are encouraged to review PRs, improve implementations, and propose new concepts via issues.
+Clarity, correctness, and teaching quality matter more than speed or volume.
 
 ## Contributing
 
@@ -64,10 +54,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Ways to help:
 
-- Review and merge PRs from the Weaver
-- Improve existing implementations
+- Review and improve existing implementations
 - Propose new technologies or concepts via issues
-- Fix bugs or clarify explanations
+- Clarify explanations and add missing edge cases
 - Expand the database with high-quality entries
 
 ## License
@@ -76,5 +65,5 @@ MIT — see [LICENSE](LICENSE).
 
 ---
 
-Maintained by [Maruhsoft](https://github.com/Maruhsoft)  
+Maintained by [maruhsoft](https://github.com/Maruhsoft)  
 Built for the open-source community.

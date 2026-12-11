@@ -1,27 +1,24 @@
 # Contributing to Concept Lab
 
-Thank you for helping educate the open-source community!
+Thank you for helping educate the open-source community.
 
 ## Ways to Contribute
 
-### 1. Review Weaver PRs
-The Weaver creates PRs with educational implementations. Review them for correctness, clarity, and pedagogical value. Suggest improvements or approve/merge.
-
-### 2. Improve Existing Implementations
+### 1. Improve Existing Implementations
 Found a clearer example, better test coverage, or a missing edge case? Open a PR against the relevant branch or main.
 
-### 3. Propose New Concepts or Technologies
+### 2. Propose New Concepts or Technologies
 Open an issue with the label `new-concept` or `new-technology`. Include:
 - Technology name and category
 - Concept title and short description
 - Why it is educationally valuable
 - Suggested difficulty
 
-### 4. Expand the Database Manually
+### 3. Expand the Database
 Edit `data/concepts-db.json` following the schema in `schemas/concepts-db.schema.json`. Keep IDs stable and status accurate.
 
-### 5. Close the Loop on Issues
-Many issues are created for remaining work. Claiming and completing them is highly valuable.
+### 4. Close the Loop on Issues
+Issues track remaining depth or ideas that need more thought. Claiming and completing them is highly valuable.
 
 ## Code Style for Implementations
 
@@ -34,8 +31,8 @@ Many issues are created for remaining work. Claiming and completing them is high
 
 ## Branch Naming
 
-- Weaver uses: `weave/<tech-slug>-<concept-slug>`
-- Human contributions: `improve/<description>` or `docs/<description>`
+- Descriptive and concept-focused, e.g. `python-decorators`, `go-goroutines-channels`, or `weave/python-decorators`
+- Human improvements: `improve/<description>` or `docs/<description>`
 
 ## Commit Messages
 
