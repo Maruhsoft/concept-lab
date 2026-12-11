@@ -3,7 +3,7 @@
     "version": "1.0.0",
     "description": "Living database mapping languages, frameworks and technologies to educational concepts for the open-source community.",
     "last_updated": "2026-12-11",
-    "maintainer": "Maruhsoft"
+    "maintainer": "maruhsoft"
   },
   "technologies": {
     "python": {
@@ -14,7 +14,7 @@
         {
           "id": "python-decorators",
           "title": "Decorators",
-          "description": "A decorator is a function that takes another function and extends its behavior without permanently modifying it. Used heavily for logging, timing, authentication, caching, and framework features (Flask, FastAPI, pytest).",
+          "description": "A decorator is a function that takes another function and extends its behaviour without permanently modifying it. Used heavily for logging, timing, authentication, caching, and framework features (Flask, FastAPI, pytest).",
           "difficulty": "intermediate",
           "tags": ["functional", "metaprogramming", "closures"],
           "status": "pending",
@@ -167,7 +167,7 @@
         {
           "id": "go-goroutines-channels",
           "title": "Goroutines & Channels",
-          "description": "Lightweight concurrent functions (goroutines) communicating via typed channels. The foundation of Go's concurrency model ("do not communicate by sharing memory; share memory by communicating").",
+          "description": "Lightweight concurrent functions (goroutines) communicating via typed channels. The foundation of Go's concurrency model (\"do not communicate by sharing memory; share memory by communicating\").",
           "difficulty": "intermediate",
           "tags": ["concurrency", "csp"],
           "status": "pending",
@@ -189,7 +189,7 @@
         {
           "id": "go-error-handling",
           "title": "Explicit Error Handling",
-          "description": "Go treats errors as values. The idiomatic if err != nil pattern, error wrapping, and sentinel vs custom errors.",
+          "description": "Go treats errors as values. The idiomatic if err != nil pattern, error wrapping, and sentinel versus custom errors.",
           "difficulty": "beginner",
           "tags": ["error-handling", "idioms"],
           "status": "pending",
@@ -218,7 +218,7 @@
         {
           "id": "rust-traits",
           "title": "Traits",
-          "description": "Traits define shared behavior. They are similar to interfaces but more powerful with associated types, default methods, and trait bounds.",
+          "description": "Traits define shared behaviour. They are similar to interfaces but more powerful with associated types, default methods, and trait bounds.",
           "difficulty": "intermediate",
           "tags": ["abstraction", "generics", "polymorphism"],
           "status": "pending",
@@ -324,7 +324,7 @@
     {
       "id": "concurrency-models",
       "title": "Concurrency Models Comparison",
-      "description": "Threads & locks vs actors vs CSP (channels) vs async/await vs STM. Understanding trade-offs helps choose the right model for a problem.",
+      "description": "Threads and locks versus actors versus CSP (channels) versus async/await versus STM. Understanding trade-offs helps choose the right model for a problem.",
       "difficulty": "advanced",
       "tags": ["concurrency", "architecture", "systems"],
       "status": "pending",
