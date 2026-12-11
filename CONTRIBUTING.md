@@ -31,8 +31,8 @@ Issues track remaining depth or ideas that need more thought. Claiming and compl
 
 ## Branch Naming
 
-- Descriptive and concept-focused, e.g. `python-decorators`, `go-goroutines-channels`, or `weave/python-decorators`
-- Human improvements: `improve/<description>` or `docs/<description>`
+- Descriptive and concept-focused, e.g. `python-decorators`, `go-goroutines-channels`
+- Improvements: `improve/<description>` or `docs/<description>`
 
 ## Commit Messages
 
