@@ -17,8 +17,8 @@
           "description": "A decorator is a function that takes another function and extends its behavior without permanently modifying it. Used heavily for logging, timing, authentication, caching, and framework features (Flask, FastAPI, pytest).",
           "difficulty": "intermediate",
           "tags": ["functional", "metaprogramming", "closures"],
-          "status": "pending",
-          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "status": "implemented",
+          "implementation": { "branch": "python-decorators", "path": "implementations/python/python-decorators", "pr_number": null, "issue_number": null },
           "related": ["python-closures", "python-higher-order-functions"],
           "resources": []
         },
@@ -167,7 +167,7 @@
         {
           "id": "go-goroutines-channels",
           "title": "Goroutines & Channels",
-          "description": "Lightweight concurrent functions (goroutines) communicating via typed channels. The foundation of Go's concurrency model ("do not communicate by sharing memory; share memory by communicating").",
+          "description": "Lightweight concurrent functions (goroutines) communicating via typed channels. The foundation of Go's concurrency model (\"do not communicate by sharing memory; share memory by communicating\").",
           "difficulty": "intermediate",
           "tags": ["concurrency", "csp"],
           "status": "pending",
