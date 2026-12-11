@@ -40,7 +40,7 @@ Cross-cutting concepts (SOLID, design patterns, concurrency models, etc.) are al
 Contributors (starting with maruhsoft and the wider community):
 
 1. Choose a pending concept with real educational value
-2. Create a focused branch (e.g. `python-decorators` or `weave/python-decorators`)
+2. Create a focused branch (for example `python-decorators`)
 3. Write a clear, idiomatic example plus a teaching README
 4. Update the concept status and links in the database
 5. Open a pull request that helps reviewers and learners understand the idea
