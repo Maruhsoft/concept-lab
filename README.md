@@ -2,13 +2,13 @@
 
 **Educating the open-source community through living, implemented concepts.**
 
-This repository maintains a structured JSON database that maps programming languages, frameworks, libraries, and tools to core computer science and software engineering concepts. Automated agents continuously:
+This repository maintains a structured JSON database that maps programming languages, frameworks, libraries, and tools to core computer science and software engineering concepts. A daily process we call **the Weaver** continuously:
 
-1. Select high-value pending concepts
-2. Implement clean, educational examples on well-named feature branches
-3. Open pull requests with explanations
-4. Create issues for remaining or complex work
-5. Progressively close issues and expand the knowledge base
+1. Selects high-value pending concepts
+2. Implements clean, educational examples on well-named feature branches
+3. Opens pull requests with clear explanations
+4. Creates issues for remaining or complex work
+5. Progressively closes issues and expands the knowledge base
 
 The goal is a living textbook of practical implementations that anyone can learn from, contribute to, and reuse.
 
@@ -20,9 +20,9 @@ The goal is a living textbook of practical implementations that anyone can learn
 │   └── concepts-db.json          # The living knowledge base
 ├── schemas/
 │   └── concepts-db.schema.json   # JSON Schema for validation
-├── implementations/              # Merged educational examples (by tech)
+├── implementations/              # Educational examples (by technology)
 ├── docs/
-│   └── AGENT.md                  # Guidelines for automated agents
+│   └── WEAVER.md                 # Guidelines for the Weaver process
 ├── .github/
 │   └── ISSUE_TEMPLATE/
 └── README.md
@@ -43,17 +43,17 @@ Each technology entry contains concepts with:
 
 Cross-cutting concepts (SOLID, design patterns, concurrency models, etc.) are also tracked.
 
-## How the Automation Works
+## How the Weaver Works
 
-A scheduled Grok automation runs **three times daily**. On each run it:
+A scheduled process runs several times daily. On each run the Weaver:
 
 1. Reads the current `concepts-db.json`
-2. Prioritizes pending concepts (educational value, difficulty balance, popularity of technology)
-3. Creates a branch named `concept/<tech>-<concept-slug>`
-4. Implements a focused, well-documented example (code + README section)
+2. Prioritizes pending concepts (educational value, difficulty balance, coverage)
+3. Creates a branch named `weave/<tech>-<concept-slug>`
+4. Implements a focused, well-documented example (code + teaching README)
 5. Updates the database status and links
 6. Opens a PR (or continues existing work)
-7. Creates GitHub issues for concepts that need human input or larger scope
+7. Creates GitHub issues for concepts that need more human insight or larger scope
 8. Attempts to close previously opened issues by completing remaining work
 
 Community members are encouraged to review PRs, improve implementations, and propose new concepts via issues.
@@ -64,7 +64,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Ways to help:
 
-- Review and merge PRs from the automation
+- Review and merge PRs from the Weaver
 - Improve existing implementations
 - Propose new technologies or concepts via issues
 - Fix bugs or clarify explanations
