@@ -2,7 +2,7 @@
   "meta": {
     "version": "1.0.0",
     "description": "Living database mapping languages, frameworks and technologies to educational concepts for the open-source community.",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-12",
     "maintainer": "maruhsoft"
   },
   "technologies": {
@@ -39,8 +39,8 @@
           "description": "The with statement and context managers provide a clean way to acquire and release resources (files, locks, connections) with guaranteed cleanup via __enter__/__exit__ or contextlib.",
           "difficulty": "beginner",
           "tags": ["resource-management", "clean-code"],
-          "status": "pending",
-          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "status": "implemented",
+          "implementation": { "branch": "python-context-managers", "path": "implementations/python/python-context-managers", "pr_number": null, "issue_number": null },
           "related": [],
           "resources": []
         },
