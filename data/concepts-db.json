@@ -2,7 +2,7 @@
   "meta": {
     "version": "1.0.0",
     "description": "Living database mapping languages, frameworks and technologies to educational concepts for the open-source community.",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-13",
     "maintainer": "maruhsoft"
   },
   "technologies": {
@@ -290,8 +290,8 @@
           "description": "The observer pattern implemented as a core Node class. Many Node APIs are EventEmitters. Understanding on/emit and error handling is foundational.",
           "difficulty": "beginner",
           "tags": ["events", "observer", "patterns"],
-          "status": "pending",
-          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "status": "implemented",
+          "implementation": { "branch": "node-event-emitter", "path": "implementations/nodejs/node-event-emitter", "pr_number": null, "issue_number": null },
           "related": [],
           "resources": []
         }
