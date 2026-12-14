@@ -2,7 +2,7 @@
   "meta": {
     "version": "1.0.0",
     "description": "Living database mapping languages, frameworks and technologies to educational concepts for the open-source community.",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-14",
     "maintainer": "maruhsoft"
   },
   "technologies": {
@@ -79,8 +79,8 @@
           "description": "A closure is the combination of a function and the lexical environment within which that function was declared. Enables data privacy, partial application, and many design patterns.",
           "difficulty": "intermediate",
           "tags": ["scope", "lexical", "functional"],
-          "status": "pending",
-          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "status": "implemented",
+          "implementation": { "branch": "js-closures", "path": "implementations/js/js-closures", "pr_number": null, "issue_number": null },
           "related": ["js-scope-chain"],
           "resources": []
         },
