@@ -1,17 +1,79 @@
-# Concept branch index
+# Concept catalogue
 
-`main` holds the database, schema, and this index.  
-Each concept lives on its own branch with a full end-to-end implementation.
+This catalogue is the map of Concept Lab.  
+**main** holds the shared database, schema, and this guide.  
+Each concept is explored in full on its own branch—working code, a teaching README, and an end-to-end demonstration.
 
-Browse a branch on GitHub:  
+Maintained by [maruhsoft](https://github.com/Maruhsoft).
+
+How to open a concept branch on GitHub:  
 `https://github.com/Maruhsoft/concept-lab/tree/<branch-name>`
 
-| Concept ID | Title | Technology | Branch | Status |
-|------------|-------|------------|--------|--------|
-| `go-interfaces` | Interfaces (Implicit) | Go | [`go-interfaces`](https://github.com/Maruhsoft/concept-lab/tree/go-interfaces) | on branch |
-| `js-closures` | Closures | JavaScript | [`js-closures`](https://github.com/Maruhsoft/concept-lab/tree/js-closures) | on branch |
-| `node-event-emitter` | EventEmitter | Node.js | [`node-event-emitter`](https://github.com/Maruhsoft/concept-lab/tree/node-event-emitter) | on branch |
-| `python-context-managers` | Context Managers | Python | [`python-context-managers`](https://github.com/Maruhsoft/concept-lab/tree/python-context-managers) | on branch |
-| `python-decorators` | Decorators | Python | [`python-decorators`](https://github.com/Maruhsoft/concept-lab/tree/python-decorators) | on branch |
+---
 
-When a new concept branch is added, this table is updated on `main` so every branch remains discoverable from the default branch.
+## Languages
+
+### Python
+
+Python is used here for clarity of expression: the examples favour readable idioms and patterns you will meet in real codebases.
+
+#### Decorators
+**Branch:** [`python-decorators`](https://github.com/Maruhsoft/concept-lab/tree/python-decorators)  
+**Difficulty:** Intermediate  
+**What you will learn:** How a function can wrap another to extend behaviour without changing the original source—logging, timing, retries, and the role of `functools.wraps`. Parameterised decorators and class-based forms are included so the idea is shown from simple cases through to practical patterns.
+
+#### Context managers
+**Branch:** [`python-context-managers`](https://github.com/Maruhsoft/concept-lab/tree/python-context-managers)  
+**Difficulty:** Beginner  
+**What you will learn:** The `with` statement and how resources are acquired and released safely. Covers `__enter__` / `__exit__`, `contextlib`, and why guaranteed cleanup matters for files, locks, and connections.
+
+### JavaScript
+
+JavaScript examples focus on the language’s own model of scope, asynchronous work, and inheritance—not on any single framework.
+
+#### Closures
+**Branch:** [`js-closures`](https://github.com/Maruhsoft/concept-lab/tree/js-closures)  
+**Difficulty:** Intermediate  
+**What you will learn:** How a function retains access to the lexical environment in which it was created. Data privacy, partial application, and everyday patterns that depend on closures are demonstrated end to end.
+
+### Go
+
+Go examples emphasise composition, explicit error handling, and the language’s approach to interfaces and concurrency.
+
+#### Interfaces (implicit)
+**Branch:** [`go-interfaces`](https://github.com/Maruhsoft/concept-lab/tree/go-interfaces)  
+**Difficulty:** Beginner  
+**What you will learn:** How types satisfy interfaces without an explicit `implements` declaration, and how that supports loose coupling and clear package boundaries. Small, runnable examples show the idea in practice.
+
+---
+
+## Runtimes
+
+### Node.js
+
+Node.js examples sit at the boundary between language and platform: events, streams, and the APIs that shape server-side JavaScript.
+
+#### EventEmitter
+**Branch:** [`node-event-emitter`](https://github.com/Maruhsoft/concept-lab/tree/node-event-emitter)  
+**Difficulty:** Beginner  
+**What you will learn:** The observer pattern as implemented by Node’s `EventEmitter`—`on`, `emit`, error handling, and why so many core APIs are built this way. A complete walkthrough from subscription to emission.
+
+---
+
+## Cross-cutting ideas (planned)
+
+These appear in the database and will gain dedicated branches as work progresses:
+
+- **SOLID principles** — design guidance that keeps modules understandable and flexible
+- **Classic design patterns** — reusable structures with clear conditions for use
+- **Concurrency models** — threads and locks, actors, CSP, async/await, and when each fits
+- **Testing strategies** — unit, integration, and end-to-end approaches that stay maintainable
+
+---
+
+## How this catalogue grows
+
+When a new concept is ready, it receives its own branch with a full demonstration.  
+This file on **main** is then updated so every branch remains discoverable by category, with a short explanation of what the branch teaches.
+
+For the structured status of every concept (including those not yet on a branch), see [`data/concepts-db.json`](data/concepts-db.json).

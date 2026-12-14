@@ -2,84 +2,47 @@
 
 **Educating the open-source community through living, implemented concepts.**
 
-This repository maintains a structured JSON database that maps programming languages, frameworks, libraries, and tools to core computer science and software engineering concepts. The aim is a living textbook of practical implementations that anyone can learn from, contribute to, and reuse.
+This repository maps programming languages, frameworks, libraries, and tools to core computer science and software engineering ideas. Each concept is demonstrated end to end on its own branch—clear code, a teaching README, and practical examples anyone can study and reuse.
 
-Human ingenuity drives every example: careful selection of concepts, clear teaching material, idiomatic code, and thoughtful documentation.
+Maintained by [maruhsoft](https://github.com/Maruhsoft).
 
-## Repository Structure
+## Where to start
+
+- **[Concept catalogue](BRANCHES.md)** — categories, short explanations, and links to every concept branch
+- **[Database](data/concepts-db.json)** — structured status of all concepts (pending through implemented)
+- **[Schema](schemas/concepts-db.schema.json)** — shape of the database
+
+## Layout
 
 ```
 .
-├── data/
-│   └── concepts-db.json          # The living knowledge base
-├── schemas/
-│   └── concepts-db.schema.json   # JSON Schema for validation
-├── BRANCHES.md                   # Index of every concept branch
-├── implementations/              # Placeholder on main; full examples live on concept branches
-├── .github/
-│   └── ISSUE_TEMPLATE/
+├── data/concepts-db.json       # Knowledge base
+├── schemas/                    # Validation schema
+├── BRANCHES.md                 # Catalogue of concept branches
+├── implementations/            # Placeholder on main; full work lives on concept branches
+├── .github/ISSUE_TEMPLATE/
 └── README.md
 ```
 
-## Concept branches
+**main** holds the shared material and the catalogue.  
+**Concept branches** (for example `python-decorators`, `go-interfaces`) hold the implementations.
 
-Each concept is implemented end to end on its **own branch**.  
-`main` stays separate: it holds the database, docs, and an **index of all concept branches**.
+## How work is organised
 
-See **[BRANCHES.md](BRANCHES.md)** for the full list with links.
+1. A concept is chosen for its educational value—any language or framework in the database may be next.
+2. An issue may track scope or remaining depth.
+3. A branch named after the concept receives a complete demonstration.
+4. The catalogue on **main** is updated so the new branch is listed under the right category with a short explanation.
+5. Issues are closed when the demonstration is complete, or left open with a clear note of what is still needed.
 
-Examples of existing branches:
-
-- [`python-decorators`](https://github.com/Maruhsoft/concept-lab/tree/python-decorators)
-- [`python-context-managers`](https://github.com/Maruhsoft/concept-lab/tree/python-context-managers)
-- [`js-closures`](https://github.com/Maruhsoft/concept-lab/tree/js-closures)
-- [`go-interfaces`](https://github.com/Maruhsoft/concept-lab/tree/go-interfaces)
-- [`node-event-emitter`](https://github.com/Maruhsoft/concept-lab/tree/node-event-emitter)
-
-## The Database
-
-See [`data/concepts-db.json`](data/concepts-db.json).
-
-Each technology entry contains concepts with:
-
-- Unique `id`
-- Clear title & description
-- Difficulty level
-- Status (`pending` | `in_progress` | `implemented` | `needs_review`)
-- Links to branches and issues when work exists
-- Tags and related concepts
-
-Cross-cutting concepts (SOLID, design patterns, concurrency models, etc.) are also tracked.
-
-## How Work Happens
-
-Contributors (starting with maruhsoft and the wider community):
-
-1. Choose a pending concept with real educational value (any technology remains eligible; selection is randomised)
-2. Open an issue for the concept when starting
-3. Create a descriptive branch named after the concept (for example `python-decorators`)
-4. Implement an end-to-end example on that branch (working source + teaching README)
-5. Update the concept entry in `data/concepts-db.json` on the concept branch, then refresh **BRANCHES.md** (and the database summary if needed) on `main` so the index points at the new branch
-6. Close the issue when the concept is fully demonstrated, or leave a precise description of remaining work for a later pass
-
-`main` does not absorb every implementation; it indexes them. Clarity, correctness, and teaching quality matter more than speed or volume.
+Clarity, correctness, and teaching quality matter more than volume.
 
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-Ways to help:
+You are welcome to improve an existing branch, propose a new concept, or extend the database. Constructive review and clearer explanations are especially valued.
 
-- Review and improve existing implementations on their branches
-- Propose new technologies or concepts via issues
-- Clarify explanations and add missing edge cases
-- Expand the database with high-quality entries
-
-## License
+## Licence
 
 MIT — see [LICENSE](LICENSE).
-
----
-
-Maintained by [maruhsoft](https://github.com/Maruhsoft)  
-Built for the open-source community.
