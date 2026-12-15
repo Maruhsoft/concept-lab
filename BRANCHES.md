@@ -27,6 +27,11 @@ Python is used here for clarity of expression: the examples favour readable idio
 **Difficulty:** Beginner  
 **What you will learn:** The `with` statement and how resources are acquired and released safely. Covers `__enter__` / `__exit__`, `contextlib`, and why guaranteed cleanup matters for files, locks, and connections.
 
+#### Generators & Yield
+**Branch:** [`python-generators`](https://github.com/Maruhsoft/concept-lab/tree/python-generators)  
+**Difficulty:** Intermediate  
+**What you will learn:** How to produce sequences lazily with the `yield` keyword so that large or infinite data can be processed without loading everything into memory. Covers generator functions, generator expressions, sending values into a generator, and practical pipelines.
+
 ### JavaScript
 
 JavaScript examples focus on the language’s own model of scope, asynchronous work, and inheritance—not on any single framework.
