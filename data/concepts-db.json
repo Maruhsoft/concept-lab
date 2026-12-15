@@ -2,7 +2,7 @@
   "meta": {
     "version": "1.0.0",
     "description": "Living database mapping languages, frameworks and technologies to educational concepts for the open-source community.",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-15",
     "maintainer": "maruhsoft"
   },
   "technologies": {
@@ -28,8 +28,8 @@
           "description": "Generators allow lazy iteration and memory-efficient processing of large (or infinite) sequences using the yield keyword and the iterator protocol.",
           "difficulty": "intermediate",
           "tags": ["iteration", "lazy-evaluation", "memory"],
-          "status": "pending",
-          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "status": "complete",
+          "implementation": { "branch": "python-generators", "path": "implementations/python/python-generators", "pr_number": null, "issue_number": null },
           "related": ["python-iterators"],
           "resources": []
         },
