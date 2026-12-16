@@ -50,6 +50,11 @@ Go examples emphasise composition, explicit error handling, and the language’s
 **Difficulty:** Beginner  
 **What you will learn:** How types satisfy interfaces without an explicit `implements` declaration, and how that supports loose coupling and clear package boundaries. Small, runnable examples show the idea in practice.
 
+#### Explicit error handling
+**Branch:** [`go-error-handling`](https://github.com/Maruhsoft/concept-lab/tree/go-error-handling)  
+**Difficulty:** Beginner  
+**What you will learn:** How Go treats errors as ordinary values. The example covers the idiomatic `if err != nil` pattern, wrapping with context using `%w`, sentinel errors versus custom types, and inspecting the chain with `errors.Is` and `errors.As`. You will see why explicit checks keep control flow visible and how useful context is added as errors travel up the stack.
+
 ---
 
 ## Runtimes
