@@ -41,6 +41,15 @@ JavaScript examples focus on the language’s own model of scope, asynchronous w
 **Difficulty:** Intermediate  
 **What you will learn:** How a function retains access to the lexical environment in which it was created. Data privacy, partial application, and everyday patterns that depend on closures are demonstrated end to end.
 
+### TypeScript
+
+TypeScript examples focus on the type system: how static types can document intent, catch mistakes early, and support reusable code without sacrificing the flexibility of JavaScript.
+
+#### Generics
+**Branch:** [`ts-generics`](https://github.com/Maruhsoft/concept-lab/tree/ts-generics)  
+**Difficulty:** Intermediate  
+**What you will learn:** How to write reusable, type-safe functions, interfaces, and classes that preserve type information across different concrete types. The demonstration covers inference, constraints with `extends`, default type parameters, and practical pitfalls of over-abstraction.
+
 ### Go
 
 Go examples emphasise composition, explicit error handling, and the language’s approach to interfaces and concurrency.
