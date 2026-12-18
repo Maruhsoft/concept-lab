@@ -2,7 +2,7 @@
   "meta": {
     "version": "1.0.0",
     "description": "Living database mapping languages, frameworks and technologies to educational concepts for the open-source community.",
-    "last_updated": "2026-12-16",
+    "last_updated": "2026-12-18",
     "maintainer": "maruhsoft"
   },
   "technologies": {
@@ -130,8 +130,8 @@
           "description": "Generics enable writing reusable, type-safe components that work over a variety of types while preserving type information.",
           "difficulty": "intermediate",
           "tags": ["typing", "generics", "reusability"],
-          "status": "pending",
-          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "status": "implemented",
+          "implementation": { "branch": "ts-generics", "path": "implementations/typescript/ts-generics", "pr_number": null, "issue_number": null },
           "related": [],
           "resources": []
         },
