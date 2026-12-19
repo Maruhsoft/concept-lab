@@ -2,7 +2,7 @@
   "meta": {
     "version": "1.0.0",
     "description": "Living database mapping languages, frameworks and technologies to educational concepts for the open-source community.",
-    "last_updated": "2026-12-18",
+    "last_updated": "2026-12-19",
     "maintainer": "maruhsoft"
   },
   "technologies": {
@@ -232,8 +232,8 @@
           "description": "Rust encodes success/failure and presence/absence in the type system with Result<T, E> and Option<T>, forcing explicit handling via match, ?, or combinators.",
           "difficulty": "beginner",
           "tags": ["error-handling", "type-system"],
-          "status": "pending",
-          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "status": "implemented",
+          "implementation": { "branch": "rust-error-handling", "path": "implementations/rust/rust-error-handling", "pr_number": null, "issue_number": null },
           "related": [],
           "resources": []
         }
