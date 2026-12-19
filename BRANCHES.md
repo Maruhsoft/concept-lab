@@ -64,6 +64,15 @@ Go examples emphasise composition, explicit error handling, and the language’s
 **Difficulty:** Beginner  
 **What you will learn:** How Go treats errors as ordinary values. The example covers the idiomatic `if err != nil` pattern, wrapping with context using `%w`, sentinel errors versus custom types, and inspecting the chain with `errors.Is` and `errors.As`. You will see why explicit checks keep control flow visible and how useful context is added as errors travel up the stack.
 
+### Rust
+
+Rust examples highlight the language’s emphasis on safety, explicitness, and zero-cost abstractions.
+
+#### Result & Option
+**Branch:** [`rust-error-handling`](https://github.com/Maruhsoft/concept-lab/tree/rust-error-handling)  
+**Difficulty:** Beginner  
+**What you will learn:** How Rust encodes success, failure, and absence in the type system with `Result<T, E>` and `Option<T>`. The demonstration shows pattern matching, the `?` operator for propagation, useful combinators, and why forcing explicit handling removes whole classes of runtime surprises.
+
 ---
 
 ## Runtimes
