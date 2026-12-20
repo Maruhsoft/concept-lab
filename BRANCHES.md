@@ -64,6 +64,11 @@ Go examples emphasise composition, explicit error handling, and the language’s
 **Difficulty:** Beginner  
 **What you will learn:** How Go treats errors as ordinary values. The example covers the idiomatic `if err != nil` pattern, wrapping with context using `%w`, sentinel errors versus custom types, and inspecting the chain with `errors.Is` and `errors.As`. You will see why explicit checks keep control flow visible and how useful context is added as errors travel up the stack.
 
+#### Goroutines & Channels
+**Branch:** [`go-goroutines-channels`](https://github.com/Maruhsoft/concept-lab/tree/go-goroutines-channels)  
+**Difficulty:** Intermediate  
+**What you will learn:** How lightweight goroutines and typed channels form Go’s preferred concurrency model. The demonstration covers worker pools, buffered channels, collecting results, and the practical discipline of communicating by sharing values rather than by sharing memory. Common pitfalls such as deadlocks and goroutine leaks are also highlighted.
+
 ### Rust
 
 Rust examples highlight the language’s emphasis on safety, explicitness, and zero-cost abstractions.
