@@ -2,7 +2,7 @@
   "meta": {
     "version": "1.0.0",
     "description": "Living database mapping languages, frameworks and technologies to educational concepts for the open-source community.",
-    "last_updated": "2026-12-19",
+    "last_updated": "2026-12-20",
     "maintainer": "maruhsoft"
   },
   "technologies": {
@@ -170,8 +170,8 @@
           "description": "Lightweight concurrent functions (goroutines) communicating via typed channels. The foundation of Go's concurrency model (\"do not communicate by sharing memory; share memory by communicating\").",
           "difficulty": "intermediate",
           "tags": ["concurrency", "csp"],
-          "status": "pending",
-          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "status": "implemented",
+          "implementation": { "branch": "go-goroutines-channels", "path": "implementations/go/go-goroutines-channels", "pr_number": null, "issue_number": null },
           "related": ["concurrency-models"],
           "resources": []
         },
