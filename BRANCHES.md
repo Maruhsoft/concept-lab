@@ -32,6 +32,11 @@ Python is used here for clarity of expression: the examples favour readable idio
 **Difficulty:** Intermediate  
 **What you will learn:** How to produce sequences lazily with the `yield` keyword so that large or infinite data can be processed without loading everything into memory. Covers generator functions, generator expressions, sending values into a generator, and practical pipelines.
 
+#### Type hints & static typing
+**Branch:** [`python-type-hints`](https://github.com/Maruhsoft/concept-lab/tree/python-type-hints)  
+**Difficulty:** Beginner  
+**What you will learn:** How optional type annotations document intent, improve tooling, and catch mistakes early without affecting runtime behaviour. The example covers function signatures, TypedDict, type aliases, and practical guidance on when the extra clarity is worthwhile.
+
 ### JavaScript
 
 JavaScript examples focus on the language’s own model of scope, asynchronous work, and inheritance—not on any single framework.
