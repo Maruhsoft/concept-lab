@@ -2,7 +2,7 @@
   "meta": {
     "version": "1.0.0",
     "description": "Living database mapping languages, frameworks and technologies to educational concepts for the open-source community.",
-    "last_updated": "2026-12-19",
+    "last_updated": "2026-12-21",
     "maintainer": "maruhsoft"
   },
   "technologies": {
@@ -61,8 +61,8 @@
           "description": "Optional static type annotations that improve readability, enable better tooling (mypy, pyright), and document expected interfaces without runtime cost.",
           "difficulty": "beginner",
           "tags": ["typing", "tooling", "documentation"],
-          "status": "pending",
-          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "status": "implemented",
+          "implementation": { "branch": "python-type-hints", "path": "implementations/python/python-type-hints", "pr_number": null, "issue_number": null },
           "related": [],
           "resources": []
         }
