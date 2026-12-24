@@ -55,6 +55,11 @@ TypeScript examples focus on the type system: how static types can document inte
 **Difficulty:** Intermediate  
 **What you will learn:** How to write reusable, type-safe functions, interfaces, and classes that preserve type information across different concrete types. The demonstration covers inference, constraints with `extends`, default type parameters, and practical pitfalls of over-abstraction.
 
+#### Utility types
+**Branch:** [`ts-utility-types`](https://github.com/Maruhsoft/concept-lab/tree/ts-utility-types)  
+**Difficulty:** Intermediate  
+**What you will learn:** How the built-in mapped and conditional utility types (`Partial`, `Required`, `Pick`, `Omit`, `Record`, `Exclude`, `Extract`, `NonNullable`, `ReturnType`, `Parameters`, and others) transform existing types for everyday patterns. The example shows shallow versus deeper needs, combining utilities, and when a named alias is clearer than a long chain.
+
 ### Go
 
 Go examples emphasise composition, explicit error handling, and the language’s approach to interfaces and concurrency.
