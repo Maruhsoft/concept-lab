@@ -2,7 +2,7 @@
   "meta": {
     "version": "1.0.0",
     "description": "Living database mapping languages, frameworks and technologies to educational concepts for the open-source community.",
-    "last_updated": "2026-12-21",
+    "last_updated": "2026-12-24",
     "maintainer": "maruhsoft"
   },
   "technologies": {
@@ -141,8 +141,8 @@
           "description": "Built-in mapped and conditional types (Partial, Required, Pick, Omit, Record, etc.) that transform existing types for common patterns.",
           "difficulty": "intermediate",
           "tags": ["typing", "mapped-types"],
-          "status": "pending",
-          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "status": "implemented",
+          "implementation": { "branch": "ts-utility-types", "path": "implementations/typescript/ts-utility-types", "pr_number": null, "issue_number": null },
           "related": ["ts-generics"],
           "resources": []
         },
