@@ -46,6 +46,11 @@ JavaScript examples focus on the language’s own model of scope, asynchronous w
 **Difficulty:** Intermediate  
 **What you will learn:** How a function retains access to the lexical environment in which it was created. Data privacy, partial application, and everyday patterns that depend on closures are demonstrated end to end.
 
+#### Promises & Async/Await
+**Branch:** [`js-promises-async`](https://github.com/Maruhsoft/concept-lab/tree/js-promises-async)  
+**Difficulty:** Intermediate  
+**What you will learn:** How Promises represent the eventual result of asynchronous work and how `async/await` lets you write that work in a sequential style. The demonstration covers creation, chaining, error handling, parallel combinators (`Promise.all`, `allSettled`, `race`), and common pitfalls such as unhandled rejections and forgetting to await.
+
 ### TypeScript
 
 TypeScript examples focus on the type system: how static types can document intent, catch mistakes early, and support reusable code without sacrificing the flexibility of JavaScript.

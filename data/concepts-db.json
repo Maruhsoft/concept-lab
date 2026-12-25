@@ -2,7 +2,7 @@
   "meta": {
     "version": "1.0.0",
     "description": "Living database mapping languages, frameworks and technologies to educational concepts for the open-source community.",
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-25",
     "maintainer": "maruhsoft"
   },
   "technologies": {
@@ -90,8 +90,8 @@
           "description": "Promises represent eventual completion (or failure) of asynchronous operations. async/await provides syntactic sugar over promises for sequential-looking asynchronous code.",
           "difficulty": "intermediate",
           "tags": ["async", "concurrency", "error-handling"],
-          "status": "pending",
-          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "status": "implemented",
+          "implementation": { "branch": "js-promises-async", "path": "implementations/javascript/js-promises-async", "pr_number": null, "issue_number": null },
           "related": [],
           "resources": []
         },
