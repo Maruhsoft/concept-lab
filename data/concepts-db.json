@@ -2,7 +2,7 @@
   "meta": {
     "version": "1.0.0",
     "description": "Living database mapping languages, frameworks and technologies to educational concepts for the open-source community.",
-    "last_updated": "2026-12-25",
+    "last_updated": "2026-12-26",
     "maintainer": "maruhsoft"
   },
   "technologies": {
@@ -50,8 +50,8 @@
           "description": "Cooperative multitasking using coroutines, the asyncio event loop, and async/await syntax for concurrent I/O-bound work without threads.",
           "difficulty": "advanced",
           "tags": ["concurrency", "asyncio", "io"],
-          "status": "pending",
-          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "status": "implemented",
+          "implementation": { "branch": "python-async-await", "path": "implementations/python/python-async-await", "pr_number": null, "issue_number": null },
           "related": ["concurrency-models"],
           "resources": []
         },
