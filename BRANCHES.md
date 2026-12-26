@@ -37,6 +37,11 @@ Python is used here for clarity of expression: the examples favour readable idio
 **Difficulty:** Beginner  
 **What you will learn:** How optional type annotations document intent, improve tooling, and catch mistakes early without affecting runtime behaviour. The example covers function signatures, TypedDict, type aliases, and practical guidance on when the extra clarity is worthwhile.
 
+#### Async / Await & Event Loop
+**Branch:** [`python-async-await`](https://github.com/Maruhsoft/concept-lab/tree/python-async-await)  
+**Difficulty:** Advanced  
+**What you will learn:** How cooperative multitasking with coroutines and the `asyncio` event loop lets a single thread handle many concurrent I/O operations. The demonstration covers defining and awaiting coroutines, running tasks in parallel with `gather`, and the practical pitfalls of blocking the loop or forgetting to await.
+
 ### JavaScript
 
 JavaScript examples focus on the language’s own model of scope, asynchronous work, and inheritance—not on any single framework.
