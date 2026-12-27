@@ -2,11 +2,13 @@
 
 This catalogue is the map of Concept Lab.  
 **main** holds the shared database, schema, and this guide.  
-Each concept is explored in full on its own branch—working code, a teaching README, and an end-to-end demonstration.
+Each concept or educational problem is explored in full on its own branch—working code, a teaching README, and an end-to-end demonstration.
 
 Maintained by [maruhsoft](https://github.com/Maruhsoft).
 
-How to open a concept branch on GitHub:  
+If you learn something here, please **star the repository**, **[follow maruhsoft](https://github.com/Maruhsoft)**, open issues with ideas, and share useful branches. That engagement helps the catalogue keep expanding.
+
+How to open a branch on GitHub:  
 `https://github.com/Maruhsoft/concept-lab/tree/<branch-name>`
 
 ---
@@ -118,6 +120,14 @@ Node.js examples sit at the boundary between language and platform: events, stre
 
 ---
 
+## Educational problems
+
+Walkthroughs of popular course- and exam-style exercises (including problems in the spirit of Harvard CS50 and similar public curricula). Each branch restates the problem in plain language, shows a full approach and solution, notes common mistakes, and explains how to run the code. **These materials are for learning—not for submitting as assessed coursework.**
+
+_New problem branches will appear here as they are completed._
+
+---
+
 ## Cross-cutting ideas (planned)
 
 These appear in the database and will gain dedicated branches as work progresses:
@@ -131,7 +141,9 @@ These appear in the database and will gain dedicated branches as work progresses
 
 ## How this catalogue grows
 
-When a new concept is ready, it receives its own branch with a full demonstration.  
+When a new concept or educational problem is ready, it receives its own branch with a full demonstration.  
 This file on **main** is then updated so every branch remains discoverable by category, with a short explanation of what the branch teaches.
 
-For the structured status of every concept (including those not yet on a branch), see [`data/concepts-db.json`](data/concepts-db.json).
+For the structured status of language and framework concepts, see [`data/concepts-db.json`](data/concepts-db.json).
+
+**Keep it going:** star this repository, [follow maruhsoft](https://github.com/Maruhsoft), and share branches that helped you.
