@@ -2,7 +2,7 @@
 
 This catalogue is the map of Concept Lab.  
 **main** holds the shared database, schema, and this guide.  
-Each concept or educational problem is explored in full on its own branch—working code, a teaching README, and an end-to-end demonstration.
+Each concept or practical problem is explored in full on its own branch—working code, a teaching README, and an end-to-end demonstration.
 
 Maintained by [maruhsoft](https://github.com/Maruhsoft).
 
@@ -124,7 +124,15 @@ Node.js examples sit at the boundary between language and platform: events, stre
 
 Walkthroughs of popular course- and exam-style exercises (including problems in the spirit of Harvard CS50 and similar public curricula). Each branch restates the problem in plain language, shows a full approach and solution, notes common mistakes, and explains how to run the code. **These materials are for learning—not for submitting as assessed coursework.**
 
-_New problem branches will appear here as they are completed._
+_New educational problem branches will appear here as they are completed._
+
+---
+
+## Interview problems
+
+Common coding-interview patterns and exercises: arrays, strings, trees, graphs, dynamic programming, and related skills. Each branch explains the approach, complexity, trade-offs, typical follow-up questions, and provides working code. **Framed for understanding so you can adapt under pressure—not for copying answers into an interview.**
+
+_New interview problem branches will appear here as they are completed._
 
 ---
 
@@ -141,7 +149,7 @@ These appear in the database and will gain dedicated branches as work progresses
 
 ## How this catalogue grows
 
-When a new concept or educational problem is ready, it receives its own branch with a full demonstration.  
+When a new concept or practical problem is ready, it receives its own branch with a full demonstration.  
 This file on **main** is then updated so every branch remains discoverable by category, with a short explanation of what the branch teaches.
 
 For the structured status of language and framework concepts, see [`data/concepts-db.json`](data/concepts-db.json).

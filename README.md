@@ -1,8 +1,8 @@
 # Concept Lab
 
-**Educating the open-source community through living, implemented concepts—and clear walkthroughs of popular educational problems.**
+**Living concepts, course-style problems, and interview patterns—implemented end to end for learning.**
 
-This repository maps programming languages, frameworks, libraries, and tools to core computer science and software engineering ideas. It also explores well-known course- and exam-style problems (for example challenges in the spirit of Harvard CS50 and similar public curricula) with full explanations and working solutions meant for learning.
+This repository maps programming languages, frameworks, libraries, and tools to core computer science and software engineering ideas. It also explores practical problems people meet when studying or interviewing: course- and exam-style challenges (for example in the spirit of Harvard CS50), and coding-interview patterns (arrays, strings, trees, graphs, dynamic programming, and related skills), with full explanations and working solutions meant for understanding.
 
 Each topic lives on its own branch: clear code, a teaching README, and practical examples anyone can study and reuse.
 
@@ -29,16 +29,17 @@ If this material helps you, please **star the repository**, **[follow maruhsoft]
 ```
 
 **main** holds the shared material and the catalogue.  
-**Topic branches** (for example `python-decorators`, or a CS50-style problem walkthrough) hold the implementations.
+**Topic branches** hold the implementations (concepts, course-style problems, or interview patterns).
 
 ## What you will find
 
 1. **Language and framework concepts** — decorators, closures, interfaces, error handling, concurrency primitives, and more, demonstrated end to end.
 2. **Educational problems** — walkthroughs of popular exam- and course-style exercises: problem restated in plain language, approach, solution, pitfalls, and how to run the code. These are for study, not for submitting as assessed coursework.
+3. **Interview problems** — common coding-interview patterns with approach, complexity, trade-offs, typical follow-up questions, and working code. Framed so you can adapt under pressure—not copy answers into an interview.
 
 ## How work is organised
 
-1. A concept or educational problem is chosen for its teaching value.
+1. A concept or practical problem (course, exam, or interview style) is chosen for its teaching value.
 2. An issue may track scope or remaining depth.
 3. A branch named after the topic receives a complete demonstration.
 4. The catalogue on **main** is updated so the new branch is listed under the right category with a short explanation.
@@ -52,7 +53,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 You are welcome to improve an existing branch, propose a new concept or problem, or extend the database. Constructive review and clearer explanations are especially valued.
 
-**Support the work:** star this repo, [follow maruhsoft](https://github.com/Maruhsoft), and engage with issues and discussions so the educational material can continue.
+**Support the work:** star this repo, [follow maruhsoft](https://github.com/Maruhsoft), and engage with issues and discussions so the material can continue.
 
 ## Licence
 
