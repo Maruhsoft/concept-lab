@@ -132,7 +132,10 @@ _New educational problem branches will appear here as they are completed._
 
 Common coding-interview patterns and exercises: arrays, strings, trees, graphs, dynamic programming, and related skills. Each branch explains the approach, complexity, trade-offs, typical follow-up questions, and provides working code. **Framed for understanding so you can adapt under pressure—not for copying answers into an interview.**
 
-_New interview problem branches will appear here as they are completed._
+#### Two Sum
+**Branch:** [`two-sum`](https://github.com/Maruhsoft/concept-lab/tree/two-sum)  
+**Difficulty:** Easy  
+**What you will learn:** The classic hash-map complement pattern. Given an unsorted array, find the indices of two numbers that add to a target in linear time by remembering values you have already seen. Includes the brute-force comparison, complexity notes, common mistakes, and the follow-ups interviewers usually ask (sorted array, multiple answers, O(1) space).
 
 ---
 
