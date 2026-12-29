@@ -124,7 +124,10 @@ Node.js examples sit at the boundary between language and platform: events, stre
 
 Walkthroughs of popular course- and exam-style exercises (including problems in the spirit of Harvard CS50 and similar public curricula). Each branch restates the problem in plain language, shows a full approach and solution, notes common mistakes, and explains how to run the code. **These materials are for learning—not for submitting as assessed coursework.**
 
-_New educational problem branches will appear here as they are completed._
+#### CS50 Cash (minimum coins)
+**Branch:** [`cs50-cash`](https://github.com/Maruhsoft/concept-lab/tree/cs50-cash)  
+**Difficulty:** Beginner  
+**What you will learn:** The greedy algorithm applied to making change with US coins. The walkthrough covers converting a dollar amount to cents carefully, repeatedly taking the largest possible coin, why the method is optimal for these denominations, and the usual pitfalls with floating-point and input handling. In the style of CS50’s Cash problem.
 
 ---
 
