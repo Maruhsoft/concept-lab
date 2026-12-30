@@ -63,6 +63,11 @@ JavaScript examples focus on the language’s own model of scope, asynchronous w
 **Difficulty:** Advanced  
 **What you will learn:** How JavaScript’s single-threaded event loop coordinates synchronous code, the microtask queue, and the macrotask queue. The demonstration shows why a Promise callback runs before a `setTimeout` of zero, and highlights pitfalls such as microtask starvation and blocking the loop.
 
+#### Prototypal Inheritance
+**Branch:** [`js-prototypes`](https://github.com/Maruhsoft/concept-lab/tree/js-prototypes)  
+**Difficulty:** Advanced  
+**What you will learn:** How objects inherit behaviour through prototype chains rather than classical class hierarchies. The demonstration covers `Object.create`, constructor functions with shared methods, constructor-based inheritance, the equivalence of `class` syntax, and common pitfalls around the constructor property and shared mutable state.
+
 ### TypeScript
 
 TypeScript examples focus on the type system: how static types can document intent, catch mistakes early, and support reusable code without sacrificing the flexibility of JavaScript.
