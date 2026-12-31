@@ -145,6 +145,11 @@ Common coding-interview patterns and exercises: arrays, strings, trees, graphs, 
 **Difficulty:** Easy  
 **What you will learn:** The classic hash-map complement pattern. Given an unsorted array, find the indices of two numbers that add to a target in linear time by remembering values you have already seen. Includes the brute-force comparison, complexity notes, common mistakes, and the follow-ups interviewers usually ask (sorted array, multiple answers, O(1) space).
 
+#### Valid Parentheses
+**Branch:** [`valid-parentheses`](https://github.com/Maruhsoft/concept-lab/tree/valid-parentheses)  
+**Difficulty:** Easy  
+**What you will learn:** The classic stack pattern for matching brackets. Given a string of parentheses, braces and brackets, determine whether every opener is closed by the correct type in the correct order. The walkthrough covers the stack approach, complexity, common mistakes (forgetting the final empty-stack check, mismatched types), and typical follow-ups such as returning the first mismatch index or supporting extra bracket kinds.
+
 ---
 
 ## Cross-cutting ideas (planned)
