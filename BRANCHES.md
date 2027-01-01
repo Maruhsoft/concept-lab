@@ -110,6 +110,11 @@ Rust examples highlight the language’s emphasis on safety, explicitness, and z
 **Difficulty:** Beginner  
 **What you will learn:** How Rust encodes success, failure, and absence in the type system with `Result<T, E>` and `Option<T>`. The demonstration shows pattern matching, the `?` operator for propagation, useful combinators, and why forcing explicit handling removes whole classes of runtime surprises.
 
+#### Ownership, Borrowing & Lifetimes
+**Branch:** [`rust-ownership`](https://github.com/Maruhsoft/concept-lab/tree/rust-ownership)  
+**Difficulty:** Advanced  
+**What you will learn:** How Rust’s ownership system gives every value a single owner, how borrowing lets you use data without transferring ownership, and how lifetime annotations express the relationships that keep references valid. The demonstration covers moves versus copies, shared versus exclusive borrows, the classic longest-string pattern, and a struct that holds a reference.
+
 ---
 
 ## Runtimes
