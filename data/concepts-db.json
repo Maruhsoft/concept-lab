@@ -2,7 +2,7 @@
   "meta": {
     "version": "1.0.0",
     "description": "Living database mapping languages, frameworks and technologies to educational concepts for the open-source community.",
-    "last_updated": "2026-12-27",
+    "last_updated": "2027-01-01",
     "maintainer": "maruhsoft"
   },
   "technologies": {
@@ -210,8 +210,8 @@
           "description": "Rust's unique memory safety system: each value has a single owner, borrowing rules prevent data races, and lifetimes ensure references remain valid.",
           "difficulty": "advanced",
           "tags": ["memory-safety", "systems", "borrowing"],
-          "status": "pending",
-          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "status": "implemented",
+          "implementation": { "branch": "rust-ownership", "path": "implementations/rust/rust-ownership", "pr_number": null, "issue_number": null },
           "related": [],
           "resources": []
         },
