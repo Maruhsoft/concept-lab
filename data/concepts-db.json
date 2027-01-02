@@ -2,7 +2,7 @@
   "meta": {
     "version": "1.0.0",
     "description": "Living database mapping languages, frameworks and technologies to educational concepts for the open-source community.",
-    "last_updated": "2027-01-01",
+    "last_updated": "2027-01-02",
     "maintainer": "maruhsoft"
   },
   "technologies": {
@@ -152,8 +152,8 @@
           "description": "A pattern combining union types with a common literal property (the discriminant) that enables exhaustive type narrowing and safer state machines.",
           "difficulty": "intermediate",
           "tags": ["typing", "pattern", "state"],
-          "status": "pending",
-          "implementation": { "branch": null, "path": null, "pr_number": null, "issue_number": null },
+          "status": "implemented",
+          "implementation": { "branch": "ts-discriminated-unions", "path": "implementations/typescript/ts-discriminated-unions", "pr_number": null, "issue_number": null },
           "related": [],
           "resources": []
         }
