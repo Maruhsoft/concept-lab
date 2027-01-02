@@ -82,6 +82,11 @@ TypeScript examples focus on the type system: how static types can document inte
 **Difficulty:** Intermediate  
 **What you will learn:** How the built-in mapped and conditional utility types (`Partial`, `Required`, `Pick`, `Omit`, `Record`, `Exclude`, `Extract`, `NonNullable`, `ReturnType`, `Parameters`, and others) transform existing types for everyday patterns. The example shows shallow versus deeper needs, combining utilities, and when a named alias is clearer than a long chain.
 
+#### Discriminated Unions
+**Branch:** [`ts-discriminated-unions`](https://github.com/Maruhsoft/concept-lab/tree/ts-discriminated-unions)  
+**Difficulty:** Intermediate  
+**What you will learn:** How a union of object types that share a common literal property (the discriminant) enables automatic type narrowing and exhaustive handling. The demonstration covers shape calculations and an asynchronous state machine, together with the never-check pattern that catches missing cases at compile time.
+
 ### Go
 
 Go examples emphasise composition, explicit error handling, and the language’s approach to interfaces and concurrency.
